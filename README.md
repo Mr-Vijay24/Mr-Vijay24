@@ -1,6 +1,11 @@
- 
-<div align="center">
-
+ <div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,50:2563EB,100:6A5ACD&height=180&section=header"
+    width="100%"
+    style="transform: rotate(180deg);"
+    alt="Profile banner"
+  />
+</div>
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=1000&color=6A5ACD&center=true&vCenter=true&width=650&height=120&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Kayya+Vijaykumar;Computer+Science+%28AI+%26+ML%29+Undergraduate;Full+Stack+Developer+%7C+AI+%26+ML+Enthusiast;Learning+%7C+Building+%7C+Growing+%F0%9F%9A%80)](https://git.io/typing-svg)
