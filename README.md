@@ -1,12 +1,12 @@
  
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:2563EB,100:00C9A7&height=190&section=header&text=KAYYA%20VIJAYKUMAR&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%20%26%20ML%20%7C%20Software%20Development&descAlignY=60&descSize=16" width="100%" />
+<div align="center">
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Kayya+Vijaykumar+%F0%9F%91%8B;Computer+Science+(AI+%26+ML)+Undergraduate;Building+useful+things+with+code;Learning+%7C+Building+%7C+Growing" />
-</a>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=1000&color=6A5ACD&center=true&vCenter=true&width=650&height=120&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Kayya+Vijaykumar;Computer+Science+%28AI+%26+ML%29+Undergraduate;Full+Stack+Developer+%7C+AI+%26+ML+Enthusiast;Learning+%7C+Building+%7C+Growing+%F0%9F%9A%80)](https://git.io/typing-svg)
 
+</div>
+ 
 <p>
 <a href="mailto:238r1a6683.VIJAY@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/kayya-vijaykumar-b48382297"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
